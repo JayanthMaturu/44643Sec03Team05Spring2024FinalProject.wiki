@@ -6,6 +6,17 @@ Our project creates a way for doctors to access the patients’ records online b
 
 Dr. Online is an app, where the patients are asked to enter their symptoms , and according to the symptoms entered the diseases is predicted (self test), respective specialists are shown. Another feature offered by this platform is, patients can book an appointment with doctors they prefer. Doctors are also capable of updating the patients’ records after a treatment or consultation has been done. Using this app, patients can also view their personal medical records and also download the reports
 
+Prototype:- <br><br>
+![image](https://github.com/JayanthMaturu/44643Sec03Team05Spring2024FinalProject/assets/143036932/2740f577-9aea-4d5b-84d2-8c1f79e4df65)  <br>
+•	User will be redirected to Signup page/ login page based on the selection in launch screen <br>
+•	If user clicks “new user?” in login screen they will be directed to signup page.  <br><br>
+
+![image](https://github.com/JayanthMaturu/44643Sec03Team05Spring2024FinalProject/assets/143036932/43ca7489-648e-40e2-8566-09c41042e59a) <br>
+•	Once the user loggs in the home screen will appear<br>
+•	Navigation to self test screen/report screen is based on user’s selection in home screen.  <br><br>
+
+![image](https://github.com/JayanthMaturu/44643Sec03Team05Spring2024FinalProject/assets/143036932/d17d1e51-9c90-42ad-9a96-0847e7068b58) <br>
+•	Once the doctor logs in the doctor home screen will appear. <br><br>
 
 Roles and Responsibilities: - 
 
