@@ -7,7 +7,9 @@ Our project creates a way for doctors to access the patients’ records online b
 Dr. Online is an app, where the patients are asked to enter their symptoms , and according to the symptoms entered the diseases is predicted (self test), respective specialists are shown. Another feature offered by this platform is, patients can book an appointment with doctors they prefer. Doctors are also capable of updating the patients’ records after a treatment or consultation has been done. Using this app, patients can also view their personal medical records and also download the reports
 
 dataset url :https://github.com/anujdutt9/Disease-Prediction-from-Symptoms.git
+Everyone started Working on individual task collected dataset for diseases prediction using symptoms list. choosen logo for project.
 
+Implemented Sign up and login page and created ml and started api.
 
 Prototype:- <br><br>
 ![image](https://github.com/JayanthMaturu/44643Sec03Team05Spring2024FinalProject/assets/143036932/2740f577-9aea-4d5b-84d2-8c1f79e4df65)  <br>
