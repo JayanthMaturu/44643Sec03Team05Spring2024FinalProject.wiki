@@ -4,7 +4,7 @@ Every hospital or clinic uses some form of records to store the information of t
 
 Our project creates a way for doctors to access the patients’ records online by referring to the patients’ unique reference ID. This way the doctors treating the patients can easily access the patient’s older medical records and also check the medication and consultation history of their patients respectively.  
 
-Dr. Online is an app, where the patients are asked to enter their symptoms , and according to the symptoms entered the diseases is predicted (self test), respective specialists are shown. Another feature offered by this platform is, patients can book an appointment with doctors they prefer. Doctors are also capable of updating the patients’ records after a treatment or consultation has been done. Using this app, patients can also view their personal medical records and also download the reports
+Dr. Online is an app, where the patients are asked to enter their symptoms , and according to the symptoms entered the diseases is predicted (self test), respective specialists are shown. Another feature offered by this platform is, patients can book an appointment with doctors they prefer with an enhancement. Doctors are also capable of updating the patients’ records after a treatment or consultation has been done. Using this app, patients can also view their personal medical records and also download the reports
 
 dataset url :https://github.com/anujdutt9/Disease-Prediction-from-Symptoms.git
 Everyone started Working on individual task collected dataset for diseases prediction using symptoms list. choosen logo for project.
